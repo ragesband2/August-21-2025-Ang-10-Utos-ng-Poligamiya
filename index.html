@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ang 10 Utos ng Poligamiya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            min-height: 100vh;
+            color: white;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .summary-section {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .summary-section:hover {
+            transform: translateY(-5px);
+        }
+        
+        .commandment-list {
+            list-style-type: none;
+        }
+        
+        .commandment-item {
+            background-color: rgba(255, 255, 255, 0.2);
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .commandment-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .commandment-item:hover::before {
+            left: 100%;
+        }
+        
+        .commandment-item:hover {
+            transform: translateX(10px);
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+        
+        .commandment-number {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        
+        .playing-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: #fff;
+            border-radius: 50%;
+            margin-left: 10px;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ang 10 Utos ng Poligamiya</h1>
+        
+        <div class="summary-section" id="summarySection">
+            <p><strong>Pangkalahatan:</strong> Pagkatapos ng total thyroidectomy, iwan mo na ang iyong ex-monogamiya at ex-bigamiya. Babalik pa ba sila? Hindi na, lumipat tayo sa poligamiya. May maraming isda sa dagat. Kaya kung nagretrospika ang iyong ex, ipagpalagay natin sila. Sila'y hangal. Masaya kami kasama ang mga bagong sila. Maligayang Bagong Taon, bagong ex. Ang problema ay ang puso hindi makamove on kapag nag-iisa na tayo. Kapag nahihirapan ka, ikutin mo ang iyong ex. Ano kung hindi makamove on kapag siya ay nakikipaghiwalay sa'yo? Iwanan mo sila, hanapin mo ang iba. Kung hahabol ulit sila, magrerepeat lang sila ng paghiwalay. Sila'y hangal. Mahal ko ang third party rebound at poligamiya, kaya hindi ko mahal ang ex-monogamiya at ex-bigamiya dahil ang nakaraan ay nakaraan.</p>
+        </div>
+        
+        <ul class="commandment-list">
+            <li class="commandment-item" data-text="Ikaw ay huwag tumira sa iyong ex-monogamiya at ex-bigamiya.">
+                <span class="commandment-number">1</span>
+                Ikaw ay huwag tumira sa iyong ex-monogamiya at ex-bigamiya.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay tanggapin ang kasaganaan ng mga opsyon tulad ng maraming isda sa dagat.">
+                <span class="commandment-number">2</span>
+                Ikaw ay tanggapin ang kasaganaan ng mga opsyon tulad ng maraming isda sa dagat.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay prioritisin ang iyong kaligayahan kasama ang mga bagong kasama laban sa pagpapakita ng pagdadalamhati sa nakaraan.">
+                <span class="commandment-number">3</span>
+                Ikaw ay prioritisin ang iyong kaligayahan kasama ang mga bagong kasama laban sa pagpapakita ng pagdadalamhati sa nakaraan.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay ituring ang pagbabalik ng iyong ex bilang palatandaan ng kanilang kahangalan.">
+                <span class="commandment-number">4</span>
+                Ikaw ay ituring ang pagbabalik ng iyong ex bilang palatandaan ng kanilang kahangalan.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay alalahanin na ang nakaraan ay nakaraan at tumuon sa kasalukuyan.">
+                <span class="commandment-number">5</span>
+                Ikaw ay alalahanin na ang nakaraan ay nakaraan at tumuon sa kasalukuyan.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay huwag hayaan ang pag-iisa na humantong ka pabalik sa iyong ex.">
+                <span class="commandment-number">6</span>
+                Ikaw ay huwag hayaan ang pag-iisa na humantong ka pabalik sa iyong ex.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay ikutin ang iyong ex kapag nahihirapan ka sa pag-iisa.">
+                <span class="commandment-number">7</span>
+                Ikaw ay ikutin ang iyong ex kapag nahihirapan ka sa pag-iisa.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay hanapin ang mga bagong koneksyon imbes na ibalik ang mga dating.">
+                <span class="commandment-number">8</span>
+                Ikaw ay hanapin ang mga bagong koneksyon imbes na ibalik ang mga dating.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay kilalanin ang paulit-ulit na paghiwalay bilang paterno ng kahangalan.">
+                <span class="commandment-number">9</span>
+                Ikaw ay kilalanin ang paulit-ulit na paghiwalay bilang paterno ng kahangalan.
+            </li>
+            
+            <li class="commandment-item" data-text="Ikaw ay batiin ang mga bagong simula at mga bagong relasyon.">
+                <span class="commandment-number">10</span>
+                Ikaw ay batiin ang mga bagong simula at mga bagong relasyon.
+            </li>
+        </ul>
+        
+        <footer>
+            I-click mo ang anumang utos o ang pangkalahatan para marinig ang tinig ng AI!
+        </footer>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+        let currentUtterance = null;
+
+        // Function to speak text
+        function speak(text) {
+            // Cancel any ongoing speech
+            if (currentUtterance) {
+                synth.cancel();
+            }
+
+            // Create new utterance
+            currentUtterance = new SpeechSynthesisUtterance(text);
+            
+            // Configure voice (using default voice)
+            currentUtterance.rate = 0.9;
+            currentUtterance.pitch = 1;
+            currentUtterance.volume = 1;
+            
+            // Start speaking
+            synth.speak(currentUtterance);
+        }
+
+        // Add click event listeners to all commandments and summary
+        document.querySelectorAll('.commandment-item, .summary-section').forEach(element => {
+            element.addEventListener('click', () => {
+                // Remove playing indicator from all items
+                document.querySelectorAll('.commandment-item, .summary-section').forEach(el => {
+                    el.innerHTML = el.innerHTML.replace('<span class="playing-indicator"></span>', '');
+                });
+                
+                // Get text to speak
+                const textToSpeak = element.getAttribute('data-text') || 
+                                   element.querySelector('p').textContent;
+                
+                // Add playing indicator
+                element.insertAdjacentHTML('beforeend', '<span class="playing-indicator"></span>');
+                
+                // Speak the text
+                speak(textToSpeak);
+            });
+        });
+
+        // Stop speech when leaving the page
+        window.addEventListener('beforeunload', () => {
+            if (currentUtterance) {
+                synth.cancel();
+            }
+        });
+    </script>
+</body>
+</html>
